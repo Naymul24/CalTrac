@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env files (VERY IMPORTANT)
+.env
+backend/.env
+
+# Node (future-proof)
+node_modules/
