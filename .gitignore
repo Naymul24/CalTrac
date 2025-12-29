@@ -1,15 +1,26 @@
-# macOS
-.DS_Store
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Env files (VERY IMPORTANT)
+# =====================
+# Secrets / Env
+# =====================
 .env
+.env.*
 backend/.env
+backend/.env.*
 
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# =====================
 # Node (future-proof)
+# =====================
 node_modules/
+
+# =====================
+# OS junk (macOS)
+# =====================
+.DS_Store
+._*

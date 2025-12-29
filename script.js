@@ -71,7 +71,6 @@ sections.forEach(sec => obs.observe(sec));
 
 /* ================== Early Access: Subscribe ================== */
 (() => {
-  // const API_BASE = 'https://YOUR-RENDER-SERVICE.onrender.com'; // ← CHANGE THIS
   const API_BASE = 'https://caltrac.onrender.com';
 
   const ENDPOINT = `${API_BASE}/api/subscribe`;
